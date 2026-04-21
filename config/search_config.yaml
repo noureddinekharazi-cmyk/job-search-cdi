@@ -1,0 +1,204 @@
+# Configuration recherche — Nour Eddine Kharazi
+# Cible : CDI France métropolitaine, prise de poste septembre 2026
+
+# Mots-clés de rôle. Au moins UN doit matcher le titre pour qu'une offre soit gardée.
+role_keywords:
+  - "CRM Manager"
+  - "CRM & Marketing Automation"
+  - "Marketing Automation"
+  - "Lifecycle Marketing"
+  - "Growth Marketing"
+  - "Growth Manager"
+  - "Data Marketing"
+  - "Marketing Ops"
+  - "Marketing Operations"
+  - "RevOps"
+  - "Revenue Operations"
+  - "Digital Marketing Manager"
+  - "Responsable CRM"
+  - "Responsable Marketing Digital"
+  - "Chef de projet CRM"
+  - "Responsable Acquisition"
+
+# Exclusions strictes sur le titre
+exclude_title_keywords:
+  - "stage"
+  - "stagiaire"
+  - "alternance"
+  - "alternant"
+  - "apprenti"
+  - "internship"
+  - "freelance"
+
+# Types de contrat acceptés
+accepted_contract_types:
+  - "CDI"
+
+# Filtre fraîcheur (jours)
+max_age_days: 21
+
+# Localisations acceptées — France métropolitaine entière
+# Les codes départementaux sont utilisés pour matcher location strings
+france_metropolitaine_departments:
+  - "01"
+  - "02"
+  - "03"
+  - "04"
+  - "05"
+  - "06"
+  - "07"
+  - "08"
+  - "09"
+  - "10"
+  - "11"
+  - "12"
+  - "13"
+  - "14"
+  - "15"
+  - "16"
+  - "17"
+  - "18"
+  - "19"
+  - "21"
+  - "22"
+  - "23"
+  - "24"
+  - "25"
+  - "26"
+  - "27"
+  - "28"
+  - "29"
+  - "2A"
+  - "2B"
+  - "30"
+  - "31"
+  - "32"
+  - "33"
+  - "34"
+  - "35"
+  - "36"
+  - "37"
+  - "38"
+  - "39"
+  - "40"
+  - "41"
+  - "42"
+  - "43"
+  - "44"
+  - "45"
+  - "46"
+  - "47"
+  - "48"
+  - "49"
+  - "50"
+  - "51"
+  - "52"
+  - "53"
+  - "54"
+  - "55"
+  - "56"
+  - "57"
+  - "58"
+  - "59"
+  - "60"
+  - "61"
+  - "62"
+  - "63"
+  - "64"
+  - "65"
+  - "66"
+  - "67"
+  - "68"
+  - "69"
+  - "70"
+  - "71"
+  - "72"
+  - "73"
+  - "74"
+  - "75"
+  - "76"
+  - "77"
+  - "78"
+  - "79"
+  - "80"
+  - "81"
+  - "82"
+  - "83"
+  - "84"
+  - "85"
+  - "86"
+  - "87"
+  - "88"
+  - "89"
+  - "90"
+  - "91"
+  - "92"
+  - "93"
+  - "94"
+  - "95"
+
+# Accepter le remote full France ?
+accept_full_remote_france: true
+
+# Stack technique recherchée (pour le scoring fit stack)
+stack_keywords:
+  - "HubSpot"
+  - "Salesforce"
+  - "Odoo"
+  - "Marketo"
+  - "Pardot"
+  - "Braze"
+  - "Iterable"
+  - "Customer.io"
+  - "GA4"
+  - "Google Analytics"
+  - "Looker Studio"
+  - "Looker"
+  - "Power BI"
+  - "Tableau"
+  - "Zapier"
+  - "Make"
+  - "N8N"
+  - "Segment"
+  - "mParticle"
+  - "Amplitude"
+  - "Mixpanel"
+  - "SQL"
+  - "Python"
+
+# Indicateurs d'entreprise cible (scoring fit secteur)
+sector_keywords:
+  b2b: ["B2B", "SaaS", "software", "logiciel", "plateforme", "scale-up", "scaleup", "startup"]
+  enterprise: ["groupe", "international", "multinationale", "leader mondial"]
+
+# Scoring — poids maximum par dimension (total = 100)
+scoring:
+  fit_poste_max: 30
+  fit_secteur_max: 20
+  fit_stack_max: 15
+  localisation_max: 10
+  seniorite_max: 15
+  fraicheur_max: 10
+
+  # Score localisation par catégorie
+  localisation:
+    paris_intra: 10           # 75
+    petite_couronne: 9        # 92, 93, 94
+    grande_couronne: 8        # 77, 78, 91, 95
+    metropoles_majeures: 9    # 69 (Lyon), 33 (Bordeaux), 31 (Toulouse), 44 (Nantes), 59 (Lille), 13 (Marseille), 67 (Strasbourg), 34 (Montpellier), 35 (Rennes)
+    autres_departements: 6
+    remote_france: 10
+
+  # Mapping fraîcheur
+  fraicheur:
+    seuil_excellent_jours: 7
+    seuil_bon_jours: 14
+    seuil_acceptable_jours: 21
+
+# Seuil minimal pour apparaître dans l'export Excel
+excel_min_score: 40
+
+# Seuils de surlignage Excel
+excel_highlight:
+  green_min: 70
+  yellow_min: 40
