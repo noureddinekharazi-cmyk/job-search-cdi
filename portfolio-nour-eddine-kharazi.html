@@ -1,0 +1,1087 @@
+<!doctype html>
+<html lang="fr" class="lang-fr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Nour Eddine Kharazi — Digital Marketing Specialist</title>
+<meta name="description" content="Portfolio de Nour Eddine Kharazi — Digital Marketing Specialist B2B, CRM, SEO, Data-Driven Strategy. Disponible CDI septembre 2026." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+/* =============== TOKENS =============== */
+:root{
+  --bg:#07071a; --surface:#0f0f26; --card:#18183a; --border:#2e2e5a;
+  --purple:#7c3aed; --pink:#ec4899; --orange:#f97316; --lavender:#a855f7;
+  --green:#34d399; --teal:#22d3ee; --yellow:#fbbf24;
+  --text:#eeeef8; --muted:#9090b8; --light:#c0c0e0;
+  --grad:linear-gradient(135deg,#7c3aed 0%,#ec4899 50%,#f97316 100%);
+  --radius:18px;
+  --shadow:0 20px 60px -20px rgba(124,58,237,.35);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:'DM Sans',system-ui,sans-serif;
+  background:var(--bg); color:var(--text);
+  font-weight:300; line-height:1.6; overflow-x:hidden;
+  -webkit-font-smoothing:antialiased;
+}
+/* Background decorative orbs */
+body::before,body::after{
+  content:""; position:fixed; pointer-events:none; z-index:0;
+  width:600px; height:600px; border-radius:50%; filter:blur(120px); opacity:.25;
+}
+body::before{ background:radial-gradient(circle,#7c3aed 0%,transparent 70%); top:-100px; left:-150px; }
+body::after{ background:radial-gradient(circle,#f97316 0%,transparent 70%); bottom:-100px; right:-150px; }
+h1,h2,h3,h4{font-family:'Syne',sans-serif; letter-spacing:-0.03em; font-weight:700; line-height:1.1}
+a{color:inherit; text-decoration:none}
+img{max-width:100%}
+.container{max-width:1200px; margin:0 auto; padding:0 28px; position:relative; z-index:1}
+.gradient-text{
+  background:var(--grad); -webkit-background-clip:text; background-clip:text; color:transparent;
+}
+.section{padding:120px 0; position:relative}
+.section-label{
+  font-size:.75rem; letter-spacing:.25em; text-transform:uppercase;
+  color:var(--lavender); font-weight:500; margin-bottom:16px;
+}
+.section h2{font-size:clamp(2rem,4.5vw,3.5rem); margin-bottom:18px}
+.section .lede{color:var(--muted); font-size:1.05rem; max-width:680px; margin-bottom:60px}
+
+/* =============== NAV =============== */
+nav{
+  position:fixed; top:0; left:0; right:0; z-index:50;
+  background:rgba(7,7,26,.7); backdrop-filter:blur(20px); -webkit-backdrop-filter:blur(20px);
+  border-bottom:1px solid transparent; transition:border-color .3s ease;
+}
+nav.scrolled{border-bottom-color:var(--border)}
+.nav-inner{
+  max-width:1280px; margin:0 auto; padding:18px 28px;
+  display:flex; align-items:center; justify-content:space-between; gap:24px;
+}
+.logo{font-family:'Syne',sans-serif; font-weight:800; font-size:1.4rem;}
+.logo .dot{color:var(--pink)}
+.nav-links{display:flex; gap:32px; list-style:none}
+.nav-links a{
+  font-size:.92rem; color:var(--light); font-weight:400;
+  position:relative; padding:6px 0; transition:color .2s;
+}
+.nav-links a::after{
+  content:""; position:absolute; left:0; bottom:0; height:2px; width:0;
+  background:var(--grad); transition:width .3s ease;
+}
+.nav-links a:hover, .nav-links a.active{color:var(--text)}
+.nav-links a.active::after, .nav-links a:hover::after{width:100%}
+.lang-switch{display:flex; gap:4px; background:var(--card); border:1px solid var(--border); padding:4px; border-radius:999px}
+.lang-switch button{
+  background:transparent; border:0; cursor:pointer; color:var(--muted);
+  padding:6px 14px; border-radius:999px; font-size:.78rem; font-weight:500;
+  font-family:inherit; letter-spacing:.05em;
+}
+.lang-switch button.active{background:var(--grad); color:#fff}
+.burger{display:none; background:none; border:0; color:var(--text); font-size:1.5rem; cursor:pointer}
+.lang-en .fr-only,.lang-fr .en-only{display:none}
+
+/* =============== HERO =============== */
+.hero{
+  min-height:100vh; display:flex; align-items:center; padding:120px 0 80px;
+  position:relative;
+}
+.hero-grid{display:grid; grid-template-columns:1.4fr 1fr; gap:60px; align-items:center}
+.badge{
+  display:inline-flex; align-items:center; gap:10px;
+  background:rgba(52,211,153,.08); border:1px solid rgba(52,211,153,.3);
+  padding:8px 16px; border-radius:999px;
+  font-size:.82rem; font-weight:500; color:var(--green); margin-bottom:28px;
+}
+.dot-pulse{width:8px; height:8px; border-radius:50%; background:var(--green); position:relative}
+.dot-pulse::after{
+  content:""; position:absolute; inset:-4px; border-radius:50%;
+  background:var(--green); opacity:.5; animation:pulse 2s infinite;
+}
+@keyframes pulse{0%{transform:scale(1);opacity:.5}100%{transform:scale(2.4);opacity:0}}
+
+.hero h1{
+  font-size:clamp(2.6rem,7vw,5.4rem); font-weight:800; line-height:.95;
+  margin-bottom:8px;
+}
+.hero h1 .last{display:block}
+.bar{width:120px; height:5px; background:var(--pink); border-radius:5px; margin:14px 0 22px}
+.subtitle{font-size:1.15rem; color:var(--light); margin-bottom:8px}
+.tagline{font-weight:700; font-size:1.05rem; color:var(--text); margin-bottom:22px}
+.tagline span{color:var(--lavender)}
+.hero-desc{color:var(--muted); max-width:540px; margin-bottom:36px; font-size:1rem}
+.cta-row{display:flex; gap:14px; flex-wrap:wrap}
+.btn{
+  display:inline-flex; align-items:center; gap:10px;
+  padding:14px 26px; border-radius:999px; font-weight:500; font-size:.95rem;
+  cursor:pointer; border:0; font-family:inherit; transition:transform .2s, box-shadow .3s;
+}
+.btn-primary{background:var(--grad); color:#fff; box-shadow:var(--shadow)}
+.btn-primary:hover{transform:translateY(-2px); box-shadow:0 30px 70px -20px rgba(236,72,153,.5)}
+.btn-outline{background:transparent; color:var(--text); border:1px solid var(--border)}
+.btn-outline:hover{border-color:var(--lavender); background:rgba(168,85,247,.08)}
+
+/* photo */
+.photo-wrap{display:flex; justify-content:center; position:relative}
+.photo{
+  width:340px; height:340px; max-width:80vw; max-height:80vw;
+  border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,#1f1b4d,#0f0f26);
+  display:grid; place-items:center;
+  position:relative;
+}
+.photo::before{
+  content:""; position:absolute; inset:-3px; border-radius:50%;
+  background:var(--grad); z-index:-1;
+  animation:spin 8s linear infinite;
+}
+@keyframes spin{to{transform:rotate(360deg)}}
+.photo .initials{font-family:'Syne',sans-serif; font-size:5rem; font-weight:800; color:var(--lavender)}
+.photo small{position:absolute; bottom:30px; color:var(--muted); font-size:.7rem}
+.float-badge{
+  position:absolute; bottom:10px; right:10px;
+  background:var(--card); border:1px solid var(--border);
+  padding:12px 18px; border-radius:14px; font-size:.82rem;
+  display:flex; align-items:center; gap:8px;
+  box-shadow:var(--shadow);
+}
+
+/* metrics strip */
+.metrics{
+  display:grid; grid-template-columns:repeat(4,1fr); gap:18px;
+  margin-top:80px;
+}
+.metric{
+  background:var(--card); border:1px solid var(--border); border-radius:var(--radius);
+  padding:26px 22px; text-align:center; transition:transform .3s, box-shadow .3s, border-color .3s;
+}
+.metric:hover{transform:translateY(-4px); border-color:var(--lavender); box-shadow:0 20px 40px -20px rgba(168,85,247,.4)}
+.metric .num{
+  font-family:'Syne',sans-serif; font-weight:800; font-size:2.4rem;
+  background:var(--grad); -webkit-background-clip:text; background-clip:text; color:transparent;
+}
+.metric .lbl{font-size:.85rem; color:var(--muted); margin-top:4px}
+
+/* =============== ABOUT =============== */
+.about{background:var(--surface)}
+.about-grid{display:grid; grid-template-columns:1.2fr 1fr; gap:60px; align-items:start}
+.about-text p{color:var(--light); margin-bottom:18px; font-size:1.02rem}
+.stat-cards{display:grid; grid-template-columns:1fr 1fr; gap:16px}
+.stat-card{
+  background:var(--card); border:1px solid var(--border); border-radius:var(--radius);
+  padding:24px; transition:transform .3s, border-color .3s;
+}
+.stat-card:hover{transform:translateY(-3px); border-color:var(--pink)}
+.stat-card .v{font-family:'Syne',sans-serif; font-size:2rem; font-weight:800; color:var(--text)}
+.stat-card .v.grad{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.stat-card .l{color:var(--muted); font-size:.88rem; margin-top:6px}
+
+/* =============== SKILLS =============== */
+.skills-grid{display:grid; grid-template-columns:repeat(4,1fr); gap:20px}
+.skill-card{
+  background:var(--card); border:1px solid var(--border); border-radius:var(--radius);
+  padding:26px 22px; position:relative; overflow:hidden;
+  transition:transform .3s, border-color .3s;
+}
+.skill-card::before{
+  content:""; position:absolute; top:0; left:0; right:0; height:3px;
+  background:var(--grad); transform:scaleX(0); transform-origin:left;
+  transition:transform .35s ease;
+}
+.skill-card:hover{transform:translateY(-6px); border-color:transparent}
+.skill-card:hover::before{transform:scaleX(1)}
+.skill-card h3{font-size:1.05rem; margin-bottom:18px; display:flex; align-items:center; gap:8px}
+.skill-card ul{list-style:none}
+.skill-card li{
+  font-size:.9rem; color:var(--light); padding:7px 0;
+  border-bottom:1px dashed rgba(255,255,255,.06);
+}
+.skill-card li:last-child{border:0}
+
+.tag-cloud{display:flex; flex-wrap:wrap; gap:10px; margin-top:50px}
+.tag{
+  font-size:.78rem; padding:7px 14px; border-radius:999px;
+  border:1px solid; background:transparent; font-weight:500;
+}
+.tag.purple{color:var(--lavender); border-color:rgba(168,85,247,.4); background:rgba(168,85,247,.08)}
+.tag.pink{color:var(--pink); border-color:rgba(236,72,153,.4); background:rgba(236,72,153,.08)}
+.tag.orange{color:var(--orange); border-color:rgba(249,115,22,.4); background:rgba(249,115,22,.08)}
+.tag.green{color:var(--green); border-color:rgba(52,211,153,.4); background:rgba(52,211,153,.08)}
+.tag.teal{color:var(--teal); border-color:rgba(34,211,238,.4); background:rgba(34,211,238,.08)}
+.tag.yellow{color:var(--yellow); border-color:rgba(251,191,36,.4); background:rgba(251,191,36,.08)}
+
+/* =============== PROJECTS =============== */
+.projects{background:var(--surface)}
+.project{
+  background:var(--card); border:1px solid var(--border); border-radius:24px;
+  padding:36px; margin-bottom:24px; position:relative; overflow:hidden;
+  transition:transform .4s ease, border-color .3s;
+  perspective:1000px;
+}
+.project::before{
+  content:""; position:absolute; top:0; left:0; right:0; height:4px;
+  background:var(--grad);
+}
+.project:hover{transform:translateY(-4px); border-color:var(--lavender)}
+.project-head{
+  display:flex; flex-wrap:wrap; gap:16px; align-items:center; justify-content:space-between;
+  margin-bottom:20px;
+}
+.project-tag{
+  font-size:.72rem; letter-spacing:.15em; text-transform:uppercase;
+  color:var(--pink); font-weight:600;
+}
+.project-company{
+  font-size:.78rem; color:var(--muted); padding:6px 12px;
+  background:rgba(255,255,255,.04); border:1px solid var(--border); border-radius:999px;
+}
+.project h3{font-size:1.6rem; margin-bottom:24px}
+.project-grid{display:grid; grid-template-columns:1fr 1fr; gap:36px}
+.project-block h4{
+  font-size:.78rem; letter-spacing:.2em; text-transform:uppercase;
+  color:var(--lavender); margin-bottom:12px; font-weight:600;
+}
+.project-block p,.project-block li{color:var(--light); font-size:.95rem}
+.project-block ul{list-style:none}
+.project-block li{padding:6px 0; padding-left:22px; position:relative}
+.project-block li::before{content:"→"; position:absolute; left:0; color:var(--pink); font-weight:700}
+.results{
+  background:rgba(52,211,153,.05); border:1px solid rgba(52,211,153,.2);
+  border-radius:14px; padding:18px 22px; margin-top:20px;
+}
+.results h4{color:var(--green); font-size:.78rem; letter-spacing:.2em; text-transform:uppercase; margin-bottom:10px; font-weight:600}
+.results ul{list-style:none}
+.results li{padding:5px 0; color:var(--light); font-size:.92rem}
+.results strong{color:var(--green); font-weight:700}
+.tools-row{display:flex; flex-wrap:wrap; gap:8px; margin-top:22px}
+.tool-chip{
+  font-size:.74rem; padding:5px 12px; border-radius:6px;
+  background:rgba(255,255,255,.04); border:1px solid var(--border); color:var(--muted);
+}
+
+.projects-mid{display:grid; grid-template-columns:1fr 1fr; gap:24px}
+.projects-mid .project{margin-bottom:0}
+.projects-mid .project-grid{grid-template-columns:1fr; gap:18px}
+
+/* =============== TIMELINE =============== */
+.timeline{position:relative; padding-left:40px}
+.timeline::before{
+  content:""; position:absolute; left:11px; top:8px; bottom:8px; width:2px;
+  background:linear-gradient(to bottom,var(--purple),var(--pink));
+}
+.tl-item{position:relative; margin-bottom:50px}
+.tl-item::before{
+  content:""; position:absolute; left:-34px; top:6px; width:18px; height:18px;
+  border-radius:50%; background:var(--card); border:3px solid var(--purple);
+  box-shadow:0 0 0 4px rgba(124,58,237,.2);
+}
+.tl-item.current::before{border-color:var(--green); box-shadow:0 0 0 4px rgba(52,211,153,.2)}
+.tl-head{display:flex; flex-wrap:wrap; gap:14px; align-items:center; margin-bottom:8px}
+.tl-head h3{font-size:1.4rem}
+.tl-status{
+  display:inline-flex; align-items:center; gap:6px;
+  background:rgba(52,211,153,.1); color:var(--green);
+  padding:5px 12px; border-radius:999px; font-size:.75rem; font-weight:500;
+}
+.tl-status.alt{background:rgba(168,85,247,.1); color:var(--lavender)}
+.tl-role{color:var(--lavender); font-weight:500; font-size:1rem; margin-bottom:6px}
+.tl-meta{color:var(--muted); font-size:.85rem; margin-bottom:14px}
+.tl-item ul{list-style:none}
+.tl-item li{
+  position:relative; padding:6px 0 6px 22px; color:var(--light); font-size:.95rem;
+}
+.tl-item li::before{content:"→"; position:absolute; left:0; color:var(--pink)}
+
+/* =============== EDUCATION =============== */
+.education{background:var(--surface)}
+.edu-grid{display:grid; grid-template-columns:1fr 1fr; gap:24px; margin-bottom:32px}
+.edu-card{
+  background:var(--card); border:1px solid var(--border); border-radius:var(--radius);
+  padding:30px; position:relative; transition:transform .3s, border-color .3s;
+}
+.edu-card::before{
+  content:""; position:absolute; top:0; left:0; right:0; height:3px;
+  background:linear-gradient(90deg,var(--pink),var(--purple));
+}
+.edu-card:hover{transform:translateY(-3px); border-color:var(--pink)}
+.edu-period{
+  display:inline-block; background:rgba(168,85,247,.12); color:var(--lavender);
+  padding:6px 14px; border-radius:999px; font-size:.78rem; margin-bottom:16px;
+}
+.edu-card h3{font-size:1.25rem; margin-bottom:6px}
+.edu-school{color:var(--muted); font-size:.92rem; margin-bottom:16px}
+.edu-card ul{list-style:none}
+.edu-card li{padding:5px 0 5px 22px; position:relative; color:var(--light); font-size:.92rem}
+.edu-card li::before{content:"→"; position:absolute; left:0; color:var(--pink)}
+
+.thesis-card{
+  background:rgba(168,85,247,.04); border:1px solid var(--lavender); border-radius:var(--radius);
+  padding:30px; position:relative;
+}
+.thesis-card::before{
+  content:""; position:absolute; inset:-1px; border-radius:var(--radius);
+  background:linear-gradient(135deg,rgba(168,85,247,.4),transparent 50%,rgba(236,72,153,.4));
+  z-index:-1; opacity:.6;
+}
+.thesis-card h3{font-size:1.2rem; margin-bottom:14px; color:var(--lavender)}
+.thesis-card p{color:var(--light); font-style:italic; font-size:1rem}
+
+/* =============== CONTACT =============== */
+.contact-card{
+  background:var(--card); border:1px solid var(--border); border-radius:24px;
+  padding:60px 40px; text-align:center; max-width:780px; margin:0 auto;
+  position:relative; overflow:hidden;
+}
+.contact-card::before{
+  content:""; position:absolute; inset:-2px; border-radius:24px;
+  background:var(--grad); z-index:-1;
+  animation:spin 8s linear infinite;
+  opacity:.6;
+}
+.contact-card::after{
+  content:""; position:absolute; inset:1px; border-radius:23px;
+  background:var(--card); z-index:-1;
+}
+.contact-card h2{font-size:clamp(1.8rem,3.5vw,2.6rem); margin-bottom:14px}
+.contact-card p{color:var(--muted); margin-bottom:30px}
+.contact-links{display:flex; flex-wrap:wrap; gap:18px; justify-content:center; margin-top:24px}
+.contact-links a{
+  color:var(--light); font-size:.9rem;
+  display:inline-flex; align-items:center; gap:8px;
+  padding:10px 18px; border-radius:999px;
+  border:1px solid var(--border); transition:border-color .2s, color .2s;
+}
+.contact-links a:hover{border-color:var(--lavender); color:var(--text)}
+
+/* =============== FOOTER =============== */
+footer{
+  padding:40px 0; text-align:center; color:var(--muted); font-size:.85rem;
+  border-top:1px solid var(--border);
+}
+
+/* =============== REVEAL =============== */
+.reveal{opacity:0; transform:translateY(24px); transition:opacity .7s ease, transform .7s ease}
+.reveal.in{opacity:1; transform:none}
+
+/* =============== RESPONSIVE =============== */
+@media (max-width:900px){
+  .nav-links{
+    position:fixed; top:65px; right:-100%; width:80%; max-width:320px;
+    background:var(--surface); border-left:1px solid var(--border);
+    flex-direction:column; padding:32px 28px; height:calc(100vh - 65px);
+    transition:right .35s ease; gap:18px;
+  }
+  .nav-links.open{right:0}
+  .burger{display:block}
+  .hero-grid, .about-grid, .project-grid, .projects-mid, .edu-grid{grid-template-columns:1fr}
+  .skills-grid{grid-template-columns:1fr 1fr}
+  .metrics{grid-template-columns:1fr 1fr}
+  .photo-wrap{order:-1}
+  .photo{width:240px; height:240px}
+  .section{padding:80px 0}
+  .hero{padding-top:100px}
+  .stat-cards{grid-template-columns:1fr 1fr}
+}
+@media (max-width:560px){
+  .skills-grid, .stat-cards{grid-template-columns:1fr}
+  .nav-inner{padding:14px 20px}
+  .container{padding:0 20px}
+  .project{padding:26px 22px}
+  .contact-card{padding:40px 22px}
+}
+
+/* =============== PRINT =============== */
+@media print{
+  body{background:#fff; color:#111}
+  body::before, body::after, nav, .burger, .lang-switch, .cta-row, footer{display:none}
+  .section{padding:30px 0; page-break-inside:avoid}
+  .gradient-text, .metric .num, .stat-card .v.grad{color:#7c3aed !important; -webkit-text-fill-color:#7c3aed}
+  .project, .skill-card, .stat-card, .metric, .edu-card, .contact-card{
+    background:#fff; border:1px solid #ccc; color:#111; box-shadow:none;
+  }
+  h1,h2,h3,h4,p,li,span,.tl-meta,.muted{color:#111 !important}
+  .results{background:#f0fdf4; border-color:#34d399}
+  .photo::before, .contact-card::before{display:none}
+}
+</style>
+</head>
+<body>
+
+<!-- ========= NAV ========= -->
+<nav id="nav">
+  <div class="nav-inner">
+    <a href="#top" class="logo gradient-text">NK<span class="dot">.</span></a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about" data-fr="À propos" data-en="About">À propos</a></li>
+      <li><a href="#skills" data-fr="Compétences" data-en="Skills">Compétences</a></li>
+      <li><a href="#projects" data-fr="Projets" data-en="Projects">Projets</a></li>
+      <li><a href="#timeline" data-fr="Parcours" data-en="Experience">Parcours</a></li>
+      <li><a href="#contact" data-fr="Contact" data-en="Contact">Contact</a></li>
+    </ul>
+    <div style="display:flex; align-items:center; gap:14px">
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button data-lang="fr" class="active">FR</button>
+        <button data-lang="en">EN</button>
+      </div>
+      <button class="burger" id="burger" aria-label="Menu">☰</button>
+    </div>
+  </div>
+</nav>
+
+<!-- ========= HERO ========= -->
+<header class="hero" id="top">
+  <div class="container">
+    <div class="hero-grid">
+      <div class="reveal">
+        <span class="badge">
+          <span class="dot-pulse"></span>
+          <span data-fr="Disponible · CDI septembre 2026" data-en="Open to CDI · Available Sept. 2026">Disponible · CDI septembre 2026</span>
+        </span>
+        <h1>
+          <span>NOUR EDDINE</span>
+          <span class="last gradient-text">KHARAZI</span>
+        </h1>
+        <div class="bar"></div>
+        <div class="subtitle" data-fr="Digital Marketing Specialist" data-en="Digital Marketing Specialist">Digital Marketing Specialist</div>
+        <div class="tagline">B2B Growth <span>·</span> CRM <span>·</span> SEO <span>·</span> Data-Driven Strategy</div>
+        <p class="hero-desc"
+           data-fr="Spécialisé en performance marketing B2B, je pilote la donnée pour générer croissance organique et leads qualifiés, dans des environnements complexes et multicanaux."
+           data-en="Performance-driven B2B marketer. I leverage data to grow organic traffic and generate qualified leads in complex, multi-channel environments.">
+          Spécialisé en performance marketing B2B, je pilote la donnée pour générer croissance organique et leads qualifiés, dans des environnements complexes et multicanaux.
+        </p>
+        <div class="cta-row">
+          <a href="#projects" class="btn btn-primary">
+            <span data-fr="Voir mes projets" data-en="See my projects">Voir mes projets</span> →
+          </a>
+          <a href="#contact" class="btn btn-outline">
+            📄 <span data-fr="Mon CV" data-en="My resume">Mon CV</span>
+          </a>
+        </div>
+      </div>
+      <div class="photo-wrap reveal">
+        <div class="photo">
+          <span class="initials">NK</span>
+        </div>
+        <div class="float-badge">🎓 <span data-fr="MSc Data Marketing · INSEEC 2026" data-en="MSc Data Marketing · INSEEC 2026">MSc Data Marketing · INSEEC 2026</span></div>
+      </div>
+    </div>
+
+    <div class="metrics reveal">
+      <div class="metric"><div class="num" data-count="28" data-prefix="+" data-suffix="%">+0%</div><div class="lbl" data-fr="Trafic organique" data-en="Organic traffic">Trafic organique</div></div>
+      <div class="metric"><div class="num" data-count="18" data-prefix="+" data-suffix="%">+0%</div><div class="lbl" data-fr="ROI campagnes" data-en="Campaign ROI">ROI campagnes</div></div>
+      <div class="metric"><div class="num" data-count="30" data-prefix="+" data-suffix="%">+0%</div><div class="lbl" data-fr="Leads qualifiés" data-en="Qualified leads">Leads qualifiés</div></div>
+      <div class="metric"><div class="num" data-count="20" data-prefix="-" data-suffix="%">-0%</div><div class="lbl" data-fr="Cycle conversion" data-en="Conversion cycle">Cycle conversion</div></div>
+    </div>
+  </div>
+</header>
+
+<!-- ========= ABOUT ========= -->
+<section class="section about" id="about">
+  <div class="container">
+    <div class="section-label reveal" data-fr="Profil" data-en="Profile">Profil</div>
+    <h2 class="reveal" data-fr="À propos" data-en="About me">À propos</h2>
+    <div class="about-grid">
+      <div class="about-text reveal">
+        <p class="fr-only">Spécialisé à l'intersection de la donnée et du marketing digital, je pilote la stratégie SEO, l'analyse de performance et l'automatisation marketing. Mon point fort : transformer des exports GA4 et GSC bruts en recommandations actionnables pour les équipes produit et contenu.</p>
+        <p class="fr-only">En parallèle, je finalise mon MSc Data Marketing à l'INSEEC avec une thèse sur l'impact des chatbots IA sur l'expérience client et la performance commerciale en e-commerce — un sujet qui cristallise ma conviction que le marketing de demain est conversationnel et data-first.</p>
+        <p class="en-only">Specializing at the intersection of data and digital marketing, I drive SEO strategy, performance analysis and marketing automation. My strength: turning raw GA4 and GSC exports into actionable recommendations for product and content teams.</p>
+        <p class="en-only">I'm also completing my MSc in Data Marketing at INSEEC, with a thesis on the impact of AI chatbots on customer experience and e-commerce performance — a topic that reflects my belief that tomorrow's marketing is conversational and data-first.</p>
+      </div>
+      <div class="stat-cards reveal">
+        <div class="stat-card"><div class="v grad">2 <span data-fr="ans" data-en="yrs">ans</span></div><div class="l" data-fr="En alternance chez dormakaba France" data-en="Apprenticeship at dormakaba France">En alternance chez dormakaba France</div></div>
+        <div class="stat-card"><div class="v grad">6</div><div class="l" data-fr="Case studies projets documentés" data-en="Documented project case studies">Case studies projets documentés</div></div>
+        <div class="stat-card"><div class="v grad">~2k</div><div class="l" data-fr="Contacts enrichis via Python" data-en="Contacts enriched via Python">Contacts enrichis via Python</div></div>
+        <div class="stat-card"><div class="v grad">94%</div><div class="l" data-fr="Taux de couverture adresses" data-en="Address coverage rate">Taux de couverture adresses</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========= SKILLS ========= -->
+<section class="section" id="skills">
+  <div class="container">
+    <div class="section-label reveal" data-fr="Stack" data-en="Stack">Stack</div>
+    <h2 class="reveal" data-fr="Compétences clés" data-en="Core skills">Compétences clés</h2>
+    <p class="lede reveal" data-fr="Quatre piliers data-driven pour piloter la performance marketing de bout en bout."
+       data-en="Four data-driven pillars to drive marketing performance end to end.">
+      Quatre piliers data-driven pour piloter la performance marketing de bout en bout.
+    </p>
+
+    <div class="skills-grid">
+      <div class="skill-card reveal">
+        <h3>📊 Data &amp; Analytics</h3>
+        <ul>
+          <li>Google Analytics 4</li>
+          <li>Google Tag Manager</li>
+          <li>Looker Studio · Power BI</li>
+          <li>Excel · SQL · Python</li>
+          <li>SEMrush · Hotjar</li>
+          <li>A/B Testing · KPI Tracking</li>
+        </ul>
+      </div>
+      <div class="skill-card reveal">
+        <h3>🚀 Growth &amp; Acquisition</h3>
+        <ul>
+          <li>SEO On-page &amp; Technique</li>
+          <li>SEA Paid Ads (Meta, TikTok)</li>
+          <li>CRO &amp; Landing Page Optim.</li>
+          <li>LinkedIn Sales Navigator</li>
+          <li>Content Marketing SEO</li>
+          <li>Google Ads</li>
+        </ul>
+      </div>
+      <div class="skill-card reveal">
+        <h3>⚙️ CRM &amp; Automation</h3>
+        <ul>
+          <li>HubSpot CRM + Marketing Hub</li>
+          <li>Salesforce · Odoo · Pardot</li>
+          <li>Marketing Automation</li>
+          <li>Lead Nurturing &amp; Scoring</li>
+          <li>Email Marketing &amp; Segm.</li>
+          <li>N8N · Zapier · Make</li>
+        </ul>
+      </div>
+      <div class="skill-card reveal">
+        <h3>🤖 Tools &amp; AI</h3>
+        <ul>
+          <li>Prompt Engineering</li>
+          <li>GEO (Generative Engine Opt.)</li>
+          <li>Figma · Canva · Webflow</li>
+          <li>WordPress · Shopify</li>
+          <li>ChatGPT · Claude · Gemini</li>
+          <li>Contentful · SAP Commerce</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="tag-cloud reveal">
+      <span class="tag purple">GA4</span>
+      <span class="tag purple">GSC</span>
+      <span class="tag purple">Looker Studio</span>
+      <span class="tag purple">Power BI</span>
+      <span class="tag pink">HubSpot</span>
+      <span class="tag pink">Salesforce</span>
+      <span class="tag pink">Pardot</span>
+      <span class="tag pink">Odoo CRM</span>
+      <span class="tag orange">Python</span>
+      <span class="tag orange">SQL</span>
+      <span class="tag orange">N8N</span>
+      <span class="tag orange">Zapier</span>
+      <span class="tag orange">Make</span>
+      <span class="tag teal">Figma</span>
+      <span class="tag teal">Webflow</span>
+      <span class="tag teal">Contentful</span>
+      <span class="tag teal">WordPress</span>
+      <span class="tag teal">Shopify</span>
+      <span class="tag green">SEMrush</span>
+      <span class="tag green">Hotjar</span>
+      <span class="tag green">Meta Ads</span>
+      <span class="tag green">LinkedIn Sales Nav.</span>
+      <span class="tag yellow">ChatGPT</span>
+      <span class="tag yellow">Claude</span>
+      <span class="tag yellow">Prompt Eng.</span>
+      <span class="tag yellow">GEO</span>
+    </div>
+  </div>
+</section>
+
+<!-- ========= PROJECTS ========= -->
+<section class="section projects" id="projects">
+  <div class="container">
+    <div class="section-label reveal" data-fr="Case studies" data-en="Case studies">Case studies</div>
+    <h2 class="reveal" data-fr="Ce que j'ai construit" data-en="What I've built">Ce que j'ai construit</h2>
+    <p class="lede reveal" data-fr="Missions transformées en projets mesurables · Chiffres exacts issus des expériences professionnelles."
+       data-en="Missions turned into measurable projects · Exact figures from real-world work.">
+      Missions transformées en projets mesurables · Chiffres exacts issus des expériences professionnelles.
+    </p>
+
+    <!-- Projet 1 - featured -->
+    <article class="project reveal">
+      <div class="project-head">
+        <span class="project-tag">SEO · <span data-fr="Contenu B2B" data-en="B2B Content">Contenu B2B</span></span>
+        <span class="project-company">dormakaba France</span>
+      </div>
+      <h3 data-fr="Stratégie SEO &amp; Production de Contenu B2B" data-en="B2B SEO Strategy &amp; Content Production">Stratégie SEO &amp; Production de Contenu B2B</h3>
+      <div class="project-grid">
+        <div>
+          <div class="project-block">
+            <h4 data-fr="Contexte" data-en="Context">Contexte</h4>
+            <p data-fr="Visibilité organique quasi-nulle sur les pages produit françaises de go.dormakaba.com. Les pages closers, pivots et portes coulissantes ne ressortaient pas sur les requêtes cibles."
+               data-en="Near-zero organic visibility on French product pages of go.dormakaba.com. Closers, pivots and sliding-door pages didn't rank on target queries.">
+              Visibilité organique quasi-nulle sur les pages produit françaises de go.dormakaba.com. Les pages closers, pivots et portes coulissantes ne ressortaient pas sur les requêtes cibles.
+            </p>
+          </div>
+          <div class="project-block" style="margin-top:18px">
+            <h4 data-fr="Actions" data-en="Actions">Actions</h4>
+            <ul>
+              <li data-fr="Audit GSC + GA4 (CTR, impressions, bounce rate)" data-en="GSC + GA4 audit (CTR, impressions, bounce rate)">Audit GSC + GA4 (CTR, impressions, bounce rate)</li>
+              <li data-fr="Identification gaps mots-clés via Windsor.ai" data-en="Keyword gap analysis via Windsor.ai">Identification gaps mots-clés via Windsor.ai</li>
+              <li data-fr="Production blog + fiches produit (TS 93, TS 90, ST FLEX, RTS 87)" data-en="Blog + product pages (TS 93, TS 90, ST FLEX, RTS 87)">Production blog + fiches produit (TS 93, TS 90, ST FLEX, RTS 87)</li>
+              <li data-fr="Implémentation Contentful, validation PPM, publication" data-en="Contentful publishing, PPM validation, release">Implémentation Contentful, validation PPM, publication</li>
+              <li data-fr="Détection gaps GTM → correction du plan de taggage" data-en="GTM tracking gaps detection → tagging plan fix">Détection gaps GTM → correction du plan de taggage</li>
+            </ul>
+          </div>
+        </div>
+        <div>
+          <div class="results">
+            <h4 data-fr="Résultats" data-en="Results">Résultats</h4>
+            <ul>
+              <li>🟢 <strong>+28%</strong> <span data-fr="trafic organique sur les pages optimisées" data-en="organic traffic on optimized pages">trafic organique sur les pages optimisées</span></li>
+              <li>📄 <strong>5+</strong> <span data-fr="pages produit retravaillées et publiées" data-en="product pages reworked and published">pages produit retravaillées et publiées</span></li>
+              <li>🔧 <span data-fr="Gaps GTM identifiés et documentés" data-en="GTM gaps identified and documented">Gaps GTM identifiés et documentés</span></li>
+              <li>📊 <span data-fr="Workflow réplicable GSC → Windsor → Contentful" data-en="Repeatable workflow GSC → Windsor → Contentful">Workflow réplicable GSC → Windsor → Contentful</span></li>
+            </ul>
+          </div>
+          <div class="tools-row">
+            <span class="tool-chip">GA4</span><span class="tool-chip">GSC</span>
+            <span class="tool-chip">Windsor.ai</span><span class="tool-chip">Contentful</span>
+            <span class="tool-chip">SAP Commerce</span><span class="tool-chip">GTM</span>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- Mid grid -->
+    <div class="projects-mid">
+      <article class="project reveal">
+        <div class="project-head">
+          <span class="project-tag">Marketing Automation</span>
+          <span class="project-company">dormakaba France</span>
+        </div>
+        <h3 data-fr="Marketing Automation &amp; Nurturing B2B" data-en="B2B Marketing Automation &amp; Nurturing">Marketing Automation &amp; Nurturing B2B</h3>
+        <div class="project-grid">
+          <div>
+            <div class="project-block">
+              <h4 data-fr="Contexte" data-en="Context">Contexte</h4>
+              <p data-fr="Cycle de vente B2B trop long. Leads non qualifiés ni nourris."
+                 data-en="B2B sales cycle too long. Leads neither qualified nor nurtured.">
+                Cycle de vente B2B trop long. Leads non qualifiés ni nourris.
+              </p>
+            </div>
+            <div class="project-block" style="margin-top:14px">
+              <h4 data-fr="Actions" data-en="Actions">Actions</h4>
+              <ul>
+                <li data-fr="Mapping parcours leads par segment" data-en="Lead journey mapping per segment">Mapping parcours leads par segment</li>
+                <li data-fr="Workflows Pardot/HubSpot personnalisés" data-en="Tailored Pardot/HubSpot workflows">Workflows Pardot/HubSpot personnalisés</li>
+                <li data-fr="Lead scoring démographique + comportemental" data-en="Demographic + behavioral lead scoring">Lead scoring démographique + comportemental</li>
+                <li data-fr="Sync Salesforce CRM marketing → sales" data-en="Salesforce CRM sync marketing → sales">Sync Salesforce CRM marketing → sales</li>
+                <li data-fr="A/B test objets email + CTA" data-en="A/B test on email subjects + CTAs">A/B test objets email + CTA</li>
+              </ul>
+            </div>
+          </div>
+          <div>
+            <div class="results">
+              <h4 data-fr="Résultats" data-en="Results">Résultats</h4>
+              <ul>
+                <li>⚡ <strong>-20%</strong> <span data-fr="cycle moyen de conversion" data-en="average conversion cycle">cycle moyen de conversion</span></li>
+                <li>📬 <span data-fr="Nurturing actif sur 3 segments" data-en="Active nurturing on 3 segments">Nurturing actif sur 3 segments</span></li>
+                <li>🤝 <span data-fr="SLA marketing → sales défini" data-en="Marketing → sales SLA defined">SLA marketing → sales défini</span></li>
+              </ul>
+            </div>
+            <div class="tools-row">
+              <span class="tool-chip">Pardot</span><span class="tool-chip">HubSpot</span>
+              <span class="tool-chip">Salesforce</span><span class="tool-chip">N8N</span>
+              <span class="tool-chip">Zapier</span>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="project reveal">
+        <div class="project-head">
+          <span class="project-tag">Paid Media · ROI</span>
+          <span class="project-company">dormakaba France</span>
+        </div>
+        <h3 data-fr="Campagnes Multicanales &amp; Reporting ROI" data-en="Multi-channel Campaigns &amp; ROI Reporting">Campagnes Multicanales &amp; Reporting ROI</h3>
+        <div class="project-grid">
+          <div>
+            <div class="project-block">
+              <h4 data-fr="Contexte" data-en="Context">Contexte</h4>
+              <p data-fr="Budgets éparpillés sans attribution claire. ROI inconnu."
+                 data-en="Scattered budgets, no clear attribution. ROI unknown.">
+                Budgets éparpillés sans attribution claire. ROI inconnu.
+              </p>
+            </div>
+            <div class="project-block" style="margin-top:14px">
+              <h4 data-fr="Actions" data-en="Actions">Actions</h4>
+              <ul>
+                <li data-fr="Email + SEA + LinkedIn + Meta orchestrés" data-en="Email + SEA + LinkedIn + Meta orchestrated">Email + SEA + LinkedIn + Meta orchestrés</li>
+                <li data-fr="UTM systématiques pour attribution" data-en="Systematic UTMs for attribution">UTM systématiques pour attribution</li>
+                <li data-fr="A/B test créatifs + audiences + LP" data-en="A/B test creatives + audiences + LP">A/B test créatifs + audiences + LP</li>
+                <li data-fr="Dashboard Looker Studio (8 KPIs)" data-en="Looker Studio dashboard (8 KPIs)">Dashboard Looker Studio (8 KPIs)</li>
+                <li data-fr="Coordination ES, CH, DE, AU" data-en="Coordination ES, CH, DE, AU">Coordination ES, CH, DE, AU</li>
+              </ul>
+            </div>
+          </div>
+          <div>
+            <div class="results">
+              <h4 data-fr="Résultats" data-en="Results">Résultats</h4>
+              <ul>
+                <li>💰 <strong>+18%</strong> <span data-fr="ROI mesuré sur les campagnes" data-en="measured campaign ROI">ROI mesuré sur les campagnes</span></li>
+                <li>📊 <span data-fr="Dashboard déployé sur 5 marchés" data-en="Dashboard deployed on 5 markets">Dashboard déployé sur 5 marchés</span></li>
+                <li>🌍 <span data-fr="Reporting international harmonisé" data-en="Harmonized international reporting">Reporting international harmonisé</span></li>
+              </ul>
+            </div>
+            <div class="tools-row">
+              <span class="tool-chip">Meta Ads</span><span class="tool-chip">LinkedIn Ads</span>
+              <span class="tool-chip">Google Ads</span><span class="tool-chip">Looker Studio</span>
+              <span class="tool-chip">GA4</span>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="project reveal">
+        <div class="project-head">
+          <span class="project-tag">Lead Gen · B2B</span>
+          <span class="project-company">SYCON</span>
+        </div>
+        <h3 data-fr="Acquisition B2B &amp; Lead Generation" data-en="B2B Acquisition &amp; Lead Generation">Acquisition B2B &amp; Lead Generation</h3>
+        <div class="project-grid">
+          <div>
+            <div class="project-block">
+              <h4 data-fr="Contexte" data-en="Context">Contexte</h4>
+              <p data-fr="Aucun canal d'acquisition structuré. Pipeline vide. Pas de CRM."
+                 data-en="No structured acquisition channel. Empty pipeline. No CRM.">
+                Aucun canal d'acquisition structuré. Pipeline vide. Pas de CRM.
+              </p>
+            </div>
+            <div class="project-block" style="margin-top:14px">
+              <h4 data-fr="Actions" data-en="Actions">Actions</h4>
+              <ul>
+                <li data-fr="Définition ICP + ciblage Sales Navigator" data-en="ICP definition + Sales Navigator targeting">Définition ICP + ciblage Sales Navigator</li>
+                <li data-fr="Séquences email automation A/B testées" data-en="A/B tested email automation sequences">Séquences email automation A/B testées</li>
+                <li data-fr="Déploiement CRM Odoo from scratch" data-en="Odoo CRM deployed from scratch">Déploiement CRM Odoo from scratch</li>
+                <li data-fr="Tracking + optimisation continue" data-en="Tracking + continuous optimization">Tracking + optimisation continue</li>
+              </ul>
+            </div>
+          </div>
+          <div>
+            <div class="results">
+              <h4 data-fr="Résultats" data-en="Results">Résultats</h4>
+              <ul>
+                <li>🚀 <strong>+30%</strong> <span data-fr="leads qualifiés en 9 mois" data-en="qualified leads in 9 months">leads qualifiés en 9 mois</span></li>
+                <li>🏗️ <span data-fr="CRM Odoo opérationnel" data-en="Odoo CRM operational">CRM Odoo opérationnel</span></li>
+                <li>📈 <span data-fr="Taux de réponse optimisé" data-en="Response rate optimized">Taux de réponse optimisé</span></li>
+              </ul>
+            </div>
+            <div class="tools-row">
+              <span class="tool-chip">LinkedIn Sales Nav.</span><span class="tool-chip">Odoo CRM</span>
+              <span class="tool-chip">N8N</span><span class="tool-chip">Email automation</span>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="project reveal">
+        <div class="project-head">
+          <span class="project-tag">Dashboard · Reporting</span>
+          <span class="project-company">dormakaba France</span>
+        </div>
+        <h3 data-fr="Dashboard KPI Looker Studio" data-en="Looker Studio KPI Dashboard">Dashboard KPI Looker Studio</h3>
+        <div class="project-grid">
+          <div>
+            <div class="project-block">
+              <h4 data-fr="Contexte" data-en="Context">Contexte</h4>
+              <p data-fr="Aucune visibilité centralisée. Équipes internationales sans reporting unifié."
+                 data-en="No centralized visibility. International teams without unified reporting.">
+                Aucune visibilité centralisée. Équipes internationales sans reporting unifié.
+              </p>
+            </div>
+            <div class="project-block" style="margin-top:14px">
+              <h4 data-fr="Actions" data-en="Actions">Actions</h4>
+              <ul>
+                <li data-fr="Modélisation des 8 KPIs critiques marketing" data-en="Modeling of 8 critical marketing KPIs">Modélisation des 8 KPIs critiques marketing</li>
+                <li data-fr="Connexion GA4 + Salesforce + Google Ads" data-en="GA4 + Salesforce + Google Ads connection">Connexion GA4 + Salesforce + Google Ads</li>
+                <li data-fr="Déploiement équipes FR, ES, CH, DE, AU" data-en="FR, ES, CH, DE, AU rollout">Déploiement équipes FR, ES, CH, DE, AU</li>
+              </ul>
+            </div>
+          </div>
+          <div>
+            <div class="results">
+              <h4 data-fr="Résultats" data-en="Results">Résultats</h4>
+              <ul>
+                <li>📊 <strong>8 KPIs</strong> <span data-fr="indicateurs clés trackés" data-en="key indicators tracked">indicateurs clés trackés</span></li>
+                <li>🌐 <span data-fr="5 marchés en reporting unifié" data-en="5 markets in unified reporting">5 marchés en reporting unifié</span></li>
+                <li>⏱️ <span data-fr="Reporting temps réel pour les équipes" data-en="Real-time reporting for teams">Reporting temps réel pour les équipes</span></li>
+              </ul>
+            </div>
+            <div class="tools-row">
+              <span class="tool-chip">Looker Studio</span><span class="tool-chip">GA4</span>
+              <span class="tool-chip">Salesforce</span><span class="tool-chip">Google Sheets</span>
+              <span class="tool-chip">BigQuery</span>
+            </div>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <!-- Projet 5 - featured -->
+    <article class="project reveal" style="margin-top:24px">
+      <div class="project-head">
+        <span class="project-tag">SEO · UX · CRO</span>
+        <span class="project-company">SYCON</span>
+      </div>
+      <h3 data-fr="Audit SEO Complet &amp; Optimisation UX/CRO" data-en="Full SEO Audit &amp; UX/CRO Optimization">Audit SEO Complet &amp; Optimisation UX/CRO</h3>
+      <div class="project-grid">
+        <div>
+          <div class="project-block">
+            <h4 data-fr="Contexte" data-en="Context">Contexte</h4>
+            <p data-fr="Site quasi-invisible sur Google. Taux de rebond élevé, aucune conversion trackée, Core Web Vitals hors cibles."
+               data-en="Site nearly invisible on Google. High bounce rate, zero tracked conversions, Core Web Vitals failing.">
+              Site quasi-invisible sur Google. Taux de rebond élevé, aucune conversion trackée, Core Web Vitals hors cibles.
+            </p>
+          </div>
+          <div class="project-block" style="margin-top:18px">
+            <h4 data-fr="Actions" data-en="Actions">Actions</h4>
+            <ul>
+              <li data-fr="Audit technique : CWV, URL, balises, maillage" data-en="Technical audit: CWV, URL, meta, internal links">Audit technique : CWV, URL, balises, maillage</li>
+              <li data-fr="Hotjar : heatmaps, recordings, funnel" data-en="Hotjar: heatmaps, recordings, funnel">Hotjar : heatmaps, recordings, funnel</li>
+              <li data-fr="Identification pages high-traffic / low-CVR" data-en="High-traffic / low-CVR page identification">Identification pages high-traffic / low-CVR</li>
+              <li data-fr="Refonte UX + CRO (CTA, formulaires)" data-en="UX redesign + CRO (CTAs, forms)">Refonte UX + CRO (CTA, formulaires)</li>
+              <li data-fr="Implémentation GTM tracking conversions" data-en="GTM conversion tracking setup">Implémentation GTM tracking conversions</li>
+            </ul>
+          </div>
+        </div>
+        <div>
+          <div class="results">
+            <h4 data-fr="Résultats" data-en="Results">Résultats</h4>
+            <ul>
+              <li>📈 <strong>+45%</strong> <span data-fr="trafic organique post-optimisation" data-en="organic traffic post-optimization">trafic organique post-optimisation</span></li>
+              <li>🎯 <strong>+20%</strong> <span data-fr="engagement utilisateur (temps, pages/session)" data-en="user engagement (time, pages/session)">engagement utilisateur (temps, pages/session)</span></li>
+              <li>🔧 <span data-fr="Core Web Vitals au vert" data-en="Core Web Vitals all green">Core Web Vitals au vert</span></li>
+            </ul>
+          </div>
+          <div class="tools-row">
+            <span class="tool-chip">SEMrush</span><span class="tool-chip">Hotjar</span>
+            <span class="tool-chip">GA4</span><span class="tool-chip">Google Tag Manager</span>
+            <span class="tool-chip">Figma</span><span class="tool-chip">Screaming Frog</span>
+          </div>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ========= TIMELINE ========= -->
+<section class="section" id="timeline">
+  <div class="container">
+    <div class="section-label reveal" data-fr="Expériences" data-en="Experience">Expériences</div>
+    <h2 class="reveal" data-fr="Parcours professionnel" data-en="Career path">Parcours professionnel</h2>
+    <p class="lede reveal" data-fr="Deux ans d'alternance pour bâtir une expertise full-stack du marketing B2B."
+       data-en="Two years of apprenticeship building full-stack B2B marketing expertise.">
+      Deux ans d'alternance pour bâtir une expertise full-stack du marketing B2B.
+    </p>
+
+    <div class="timeline">
+      <div class="tl-item current reveal">
+        <div class="tl-head">
+          <h3>DORMAKABA FRANCE</h3>
+          <span class="tl-status"><span class="dot-pulse"></span> <span data-fr="En poste" data-en="Current">En poste</span></span>
+        </div>
+        <div class="tl-role">Data Marketing Manager</div>
+        <div class="tl-meta" data-fr="Octobre 2025 – Présent · Paris, France" data-en="October 2025 – Present · Paris, France">Octobre 2025 – Présent · Paris, France</div>
+        <ul>
+          <li data-fr="Pilotage campagnes multicanales (email, SEA, social) → +18% ROI" data-en="Multi-channel campaigns (email, SEA, social) → +18% ROI">Pilotage campagnes multicanales (email, SEA, social) → <strong>+18% ROI</strong></li>
+          <li data-fr="Dashboards KPI Looker Studio (8 indicateurs) multi-marchés" data-en="Looker Studio KPI dashboards (8 indicators) multi-market">Dashboards KPI Looker Studio (8 indicateurs) multi-marchés</li>
+          <li data-fr="Automatisation workflows marketing → -20% cycle conversion" data-en="Marketing workflow automation → -20% conversion cycle">Automatisation workflows marketing → <strong>-20% cycle conversion</strong></li>
+          <li data-fr="Production contenus SEO → +28% trafic organique" data-en="SEO content production → +28% organic traffic">Production contenus SEO → <strong>+28% trafic organique</strong></li>
+          <li data-fr="Collaboration équipes ES, CH, DE, AU" data-en="Collaboration with ES, CH, DE, AU teams">Collaboration équipes ES, CH, DE, AU</li>
+        </ul>
+      </div>
+
+      <div class="tl-item reveal">
+        <div class="tl-head">
+          <h3>SYCON</h3>
+          <span class="tl-status alt" data-fr="Alternance" data-en="Apprenticeship">Alternance</span>
+        </div>
+        <div class="tl-role" data-fr="Chargé de Projet Digital &amp; Growth" data-en="Digital &amp; Growth Project Manager">Chargé de Projet Digital &amp; Growth</div>
+        <div class="tl-meta" data-fr="Novembre 2024 – Septembre 2025 · Paris, France" data-en="November 2024 – September 2025 · Paris, France">Novembre 2024 – Septembre 2025 · Paris, France</div>
+        <ul>
+          <li data-fr="Acquisition B2B LinkedIn + email automation → +30% leads qualifiés" data-en="B2B LinkedIn acquisition + email automation → +30% qualified leads">Acquisition B2B LinkedIn + email automation → <strong>+30% leads qualifiés</strong></li>
+          <li data-fr="Audit SEO complet + optimisation → +45% trafic organique" data-en="Full SEO audit + optimization → +45% organic traffic">Audit SEO complet + optimisation → <strong>+45% trafic organique</strong></li>
+          <li data-fr="Optimisation UX via Hotjar → +20% engagement" data-en="UX optimization via Hotjar → +20% engagement">Optimisation UX via Hotjar → <strong>+20% engagement</strong></li>
+          <li data-fr="Déploiement CRM Odoo (segmentation, sync sales)" data-en="Odoo CRM rollout (segmentation, sales sync)">Déploiement CRM Odoo (segmentation, sync sales)</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========= EDUCATION ========= -->
+<section class="section education" id="education">
+  <div class="container">
+    <div class="section-label reveal" data-fr="Formation" data-en="Education">Formation</div>
+    <h2 class="reveal" data-fr="Formation académique" data-en="Academic background">Formation académique</h2>
+
+    <div class="edu-grid">
+      <div class="edu-card reveal">
+        <span class="edu-period">2025 – 2026</span>
+        <h3>🎓 MSc Data Marketing Manager</h3>
+        <div class="edu-school">INSEEC Paris – OMNES Education</div>
+        <ul>
+          <li data-fr="Spécialisation data-driven marketing &amp; analytics avancé" data-en="Data-driven marketing &amp; advanced analytics specialization">Spécialisation data-driven marketing &amp; analytics avancé</li>
+          <li data-fr="Thèse : impact des chatbots IA sur l'expérience client e-commerce" data-en="Thesis: AI chatbots impact on e-commerce customer experience">Thèse : impact des chatbots IA sur l'expérience client e-commerce</li>
+          <li data-fr="Format alternance · Niveau Bac+5" data-en="Apprenticeship format · Master's level">Format alternance · Niveau Bac+5</li>
+        </ul>
+      </div>
+      <div class="edu-card reveal">
+        <span class="edu-period">2024 – 2025</span>
+        <h3 data-fr="🎓 Master 2 – Marketing Digital &amp; E-Commerce" data-en="🎓 Master 2 – Digital Marketing &amp; E-Commerce">🎓 Master 2 – Marketing Digital &amp; E-Commerce</h3>
+        <div class="edu-school">ISCID-CO – Dunkerque</div>
+        <ul>
+          <li data-fr="Stratégie e-commerce internationale" data-en="International e-commerce strategy">Stratégie e-commerce internationale</li>
+          <li data-fr="Analytics avancé, SEO/SEA, marketing de contenu" data-en="Advanced analytics, SEO/SEA, content marketing">Analytics avancé, SEO/SEA, marketing de contenu</li>
+          <li data-fr="Projets en environnement professionnel B2B" data-en="Projects in B2B professional environment">Projets en environnement professionnel B2B</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="thesis-card reveal">
+      <h3 data-fr="Focus Thèse MSc" data-en="MSc Thesis Focus">Focus Thèse MSc</h3>
+      <p data-fr="« Impact des chatbots IA conversationnels sur l'expérience client et la performance commerciale en e-commerce » — Analyse de ChatGPT, Gemini et modèles spécialisés. Étude des KPIs : taux de conversion, CSAT, NPS, panier moyen. Recommandations pour décideurs B2C/B2B."
+         data-en="“Impact of conversational AI chatbots on customer experience and e-commerce performance” — Analysis of ChatGPT, Gemini and specialized models. KPI study: conversion rate, CSAT, NPS, average basket. Recommendations for B2C/B2B decision-makers.">
+        « Impact des chatbots IA conversationnels sur l'expérience client et la performance commerciale en e-commerce » — Analyse de ChatGPT, Gemini et modèles spécialisés. Étude des KPIs : taux de conversion, CSAT, NPS, panier moyen. Recommandations pour décideurs B2C/B2B.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ========= CONTACT ========= -->
+<section class="section" id="contact">
+  <div class="container">
+    <div class="contact-card reveal">
+      <div class="section-label" data-fr="Disponibilité" data-en="Availability">Disponibilité</div>
+      <h2 data-fr="Travaillons ensemble" data-en="Let's work together">Travaillons ensemble</h2>
+      <p data-fr="Disponible pour un CDI à partir de septembre 2026 — Traffic Manager · SEO Manager · Digital Marketing Specialist."
+         data-en="Available for a permanent role from September 2026 — Traffic Manager · SEO Manager · Digital Marketing Specialist.">
+        Disponible pour un CDI à partir de septembre 2026 — Traffic Manager · SEO Manager · Digital Marketing Specialist.
+      </p>
+      <a href="mailto:noureddinekharazi@gmail.com" class="btn btn-primary">
+        ✉ noureddinekharazi@gmail.com
+      </a>
+      <div class="contact-links">
+        <a href="https://linkedin.com/in/nour-eddine-kharazi" target="_blank" rel="noopener">🔗 linkedin.com/in/nour-eddine-kharazi</a>
+        <a href="tel:+33753303236">☎ +33 7 53 30 32 36</a>
+        <a href="#" onclick="window.print();return false;">📄 <span data-fr="Télécharger le CV" data-en="Download resume">Télécharger le CV</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    © 2026 Nour Eddine Kharazi · Paris, Île-de-France · <span data-fr="Conçu et codé à la main" data-en="Hand-coded with care">Conçu et codé à la main</span>
+  </div>
+</footer>
+
+<script>
+/* ========= LANGUAGE SWITCH ========= */
+(function(){
+  const body = document.body;
+  const buttons = document.querySelectorAll('.lang-switch button');
+  const stored = localStorage.getItem('nk-lang') || 'fr';
+  setLang(stored);
+  buttons.forEach(b => b.addEventListener('click', () => setLang(b.dataset.lang)));
+
+  function setLang(lang){
+    body.classList.remove('lang-fr','lang-en');
+    body.classList.add('lang-'+lang);
+    document.documentElement.lang = lang;
+    buttons.forEach(b => b.classList.toggle('active', b.dataset.lang === lang));
+    document.querySelectorAll('[data-fr],[data-en]').forEach(el => {
+      const v = el.getAttribute('data-'+lang);
+      if (v) el.textContent = v;
+    });
+    localStorage.setItem('nk-lang', lang);
+  }
+})();
+
+/* ========= NAV scroll + active state ========= */
+(function(){
+  const nav = document.getElementById('nav');
+  const links = document.querySelectorAll('.nav-links a');
+  const sections = [...links].map(a => document.querySelector(a.getAttribute('href'))).filter(Boolean);
+
+  window.addEventListener('scroll', () => {
+    nav.classList.toggle('scrolled', window.scrollY > 30);
+  });
+
+  const obs = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting){
+        const id = '#' + e.target.id;
+        links.forEach(l => l.classList.toggle('active', l.getAttribute('href') === id));
+      }
+    });
+  }, {rootMargin:'-40% 0px -55% 0px'});
+  sections.forEach(s => obs.observe(s));
+})();
+
+/* ========= MOBILE MENU ========= */
+(function(){
+  const burger = document.getElementById('burger');
+  const links = document.getElementById('navLinks');
+  burger.addEventListener('click', () => links.classList.toggle('open'));
+  links.querySelectorAll('a').forEach(a => a.addEventListener('click', () => links.classList.remove('open')));
+})();
+
+/* ========= REVEAL ON SCROLL ========= */
+(function(){
+  const items = document.querySelectorAll('.reveal');
+  const obs = new IntersectionObserver((entries) => {
+    entries.forEach((e, i) => {
+      if (e.isIntersecting){
+        setTimeout(() => e.target.classList.add('in'), i * 80);
+        obs.unobserve(e.target);
+      }
+    });
+  }, {threshold:0.1});
+  items.forEach(it => obs.observe(it));
+})();
+
+/* ========= COUNTUP ========= */
+(function(){
+  const nodes = document.querySelectorAll('[data-count]');
+  const ease = t => 1 - Math.pow(1 - t, 3);
+
+  const obs = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (!e.isIntersecting) return;
+      const n = e.target;
+      const target = parseFloat(n.dataset.count);
+      const prefix = n.dataset.prefix || '';
+      const suffix = n.dataset.suffix || '';
+      const dur = 1200;
+      const t0 = performance.now();
+      function tick(now){
+        const p = Math.min(1, (now - t0) / dur);
+        const v = Math.round(target * ease(p));
+        n.textContent = prefix + v + suffix;
+        if (p < 1) requestAnimationFrame(tick);
+      }
+      requestAnimationFrame(tick);
+      obs.unobserve(n);
+    });
+  }, {threshold:0.4});
+  nodes.forEach(n => obs.observe(n));
+})();
+
+/* ========= 3D TILT on project cards ========= */
+(function(){
+  if (window.matchMedia('(hover:none)').matches) return;
+  document.querySelectorAll('.project').forEach(card => {
+    card.addEventListener('mousemove', (e) => {
+      const r = card.getBoundingClientRect();
+      const x = (e.clientX - r.left) / r.width - 0.5;
+      const y = (e.clientY - r.top) / r.height - 0.5;
+      card.style.transform = `translateY(-4px) rotateX(${(-y*4).toFixed(2)}deg) rotateY(${(x*4).toFixed(2)}deg)`;
+    });
+    card.addEventListener('mouseleave', () => card.style.transform = '');
+  });
+})();
+</script>
+</body>
+</html>
