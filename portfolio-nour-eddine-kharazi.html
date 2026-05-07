@@ -7,7 +7,7 @@
 <meta name="description" content="Portfolio de Nour Eddine Kharazi — Digital Marketing Specialist B2B, CRM, SEO, Data-Driven Strategy. Disponible CDI septembre 2026." />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 <style>
 /* =============== TOKENS =============== */
 :root{
@@ -22,7 +22,7 @@
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{
-  font-family:'DM Sans',system-ui,sans-serif;
+  font-family:'Inter',system-ui,-apple-system,sans-serif;
   background:var(--bg); color:var(--text);
   font-weight:300; line-height:1.6; overflow-x:hidden;
   -webkit-font-smoothing:antialiased;
@@ -34,7 +34,7 @@ body::before,body::after{
 }
 body::before{ background:radial-gradient(circle,#7c3aed 0%,transparent 70%); top:-100px; left:-150px; }
 body::after{ background:radial-gradient(circle,#f97316 0%,transparent 70%); bottom:-100px; right:-150px; }
-h1,h2,h3,h4{font-family:'Syne',sans-serif; letter-spacing:-0.03em; font-weight:700; line-height:1.1}
+h1,h2,h3,h4{font-family:'Space Grotesk',system-ui,sans-serif; letter-spacing:-0.03em; font-weight:700; line-height:1.1}
 a{color:inherit; text-decoration:none}
 img{max-width:100%}
 .container{max-width:1200px; margin:0 auto; padding:0 28px; position:relative; z-index:1}
@@ -60,7 +60,7 @@ nav.scrolled{border-bottom-color:var(--border)}
   max-width:1280px; margin:0 auto; padding:18px 28px;
   display:flex; align-items:center; justify-content:space-between; gap:24px;
 }
-.logo{font-family:'Syne',sans-serif; font-weight:800; font-size:1.4rem;}
+.logo{font-family:'Space Grotesk',system-ui,sans-serif; font-weight:800; font-size:1.4rem;}
 .logo .dot{color:var(--pink)}
 .nav-links{display:flex; gap:32px; list-style:none}
 .nav-links a{
@@ -138,7 +138,14 @@ nav.scrolled{border-bottom-color:var(--border)}
   animation:spin 8s linear infinite;
 }
 @keyframes spin{to{transform:rotate(360deg)}}
-.photo .initials{font-family:'Syne',sans-serif; font-size:5rem; font-weight:800; color:var(--lavender)}
+.photo .initials{font-family:'Space Grotesk',system-ui,sans-serif; font-size:5rem; font-weight:800; color:var(--lavender)}
+.profile-img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  border-radius:inherit;
+  display:block;
+}
 .photo small{position:absolute; bottom:30px; color:var(--muted); font-size:.7rem}
 .float-badge{
   position:absolute; bottom:10px; right:10px;
@@ -159,7 +166,7 @@ nav.scrolled{border-bottom-color:var(--border)}
 }
 .metric:hover{transform:translateY(-4px); border-color:var(--lavender); box-shadow:0 20px 40px -20px rgba(168,85,247,.4)}
 .metric .num{
-  font-family:'Syne',sans-serif; font-weight:800; font-size:2.4rem;
+  font-family:'Space Grotesk',system-ui,sans-serif; font-weight:800; font-size:2.4rem;
   background:var(--grad); -webkit-background-clip:text; background-clip:text; color:transparent;
 }
 .metric .lbl{font-size:.85rem; color:var(--muted); margin-top:4px}
@@ -174,7 +181,7 @@ nav.scrolled{border-bottom-color:var(--border)}
   padding:24px; transition:transform .3s, border-color .3s;
 }
 .stat-card:hover{transform:translateY(-3px); border-color:var(--pink)}
-.stat-card .v{font-family:'Syne',sans-serif; font-size:2rem; font-weight:800; color:var(--text)}
+.stat-card .v{font-family:'Space Grotesk',system-ui,sans-serif; font-size:2rem; font-weight:800; color:var(--text)}
 .stat-card .v.grad{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
 .stat-card .l{color:var(--muted); font-size:.88rem; margin-top:6px}
 
@@ -460,9 +467,20 @@ footer{
           </a>
         </div>
       </div>
+      <!-- ⚠️ INSTRUCTION POUR NOUR EDDINE :
+           1. Place ta photo de profil dans le même dossier que ce fichier HTML
+           2. Nomme-la EXACTEMENT : photo.jpg
+              (ou photo.png — adapte alors le src ci-dessous)
+           3. Format recommandé : carré 600×600px minimum, centré sur le visage
+           4. Si aucune photo n'est trouvée, les initiales "NK" s'affichent en fallback
+      -->
       <div class="photo-wrap reveal">
         <div class="photo">
-          <span class="initials">NK</span>
+          <img src="photo.jpg"
+               alt="Nour Eddine Kharazi — Digital Marketing Specialist"
+               class="profile-img"
+               onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+          <span class="initials" style="display:none">NK</span>
         </div>
         <div class="float-badge">🎓 <span data-fr="MSc Data Marketing · INSEEC 2026" data-en="MSc Data Marketing · INSEEC 2026">MSc Data Marketing · INSEEC 2026</span></div>
       </div>
@@ -485,15 +503,15 @@ footer{
     <div class="about-grid">
       <div class="about-text reveal">
         <p class="fr-only">Spécialisé à l'intersection de la donnée et du marketing digital, je pilote la stratégie SEO, l'analyse de performance et l'automatisation marketing. Mon point fort : transformer des exports GA4 et GSC bruts en recommandations actionnables pour les équipes produit et contenu.</p>
-        <p class="fr-only">En parallèle, je finalise mon MSc Data Marketing à l'INSEEC avec une thèse sur l'impact des chatbots IA sur l'expérience client et la performance commerciale en e-commerce — un sujet qui cristallise ma conviction que le marketing de demain est conversationnel et data-first.</p>
+        <p class="fr-only">Mon expérience couvre tout le cycle de la performance B2B : du SEO technique à l'orchestration de campagnes paid multicanales, en passant par le marketing automation (HubSpot, Pardot, Salesforce) et la modélisation de dashboards Looker Studio pour piloter le ROI sur cinq marchés européens et internationaux.</p>
         <p class="en-only">Specializing at the intersection of data and digital marketing, I drive SEO strategy, performance analysis and marketing automation. My strength: turning raw GA4 and GSC exports into actionable recommendations for product and content teams.</p>
-        <p class="en-only">I'm also completing my MSc in Data Marketing at INSEEC, with a thesis on the impact of AI chatbots on customer experience and e-commerce performance — a topic that reflects my belief that tomorrow's marketing is conversational and data-first.</p>
+        <p class="en-only">My experience covers the full B2B performance cycle: from technical SEO to multichannel paid orchestration, through marketing automation (HubSpot, Pardot, Salesforce) and Looker Studio dashboard modeling to drive ROI across five European and international markets.</p>
       </div>
       <div class="stat-cards reveal">
-        <div class="stat-card"><div class="v grad">2 <span data-fr="ans" data-en="yrs">ans</span></div><div class="l" data-fr="En alternance chez dormakaba France" data-en="Apprenticeship at dormakaba France">En alternance chez dormakaba France</div></div>
+        <div class="stat-card"><div class="v grad">5</div><div class="l" data-fr="Marchés internationaux pilotés (FR · ES · CH · DE · AU)" data-en="International markets driven (FR · ES · CH · DE · AU)">Marchés internationaux pilotés (FR · ES · CH · DE · AU)</div></div>
         <div class="stat-card"><div class="v grad">6</div><div class="l" data-fr="Case studies projets documentés" data-en="Documented project case studies">Case studies projets documentés</div></div>
-        <div class="stat-card"><div class="v grad">~2k</div><div class="l" data-fr="Contacts enrichis via Python" data-en="Contacts enriched via Python">Contacts enrichis via Python</div></div>
-        <div class="stat-card"><div class="v grad">94%</div><div class="l" data-fr="Taux de couverture adresses" data-en="Address coverage rate">Taux de couverture adresses</div></div>
+        <div class="stat-card"><div class="v grad">8</div><div class="l" data-fr="KPIs modélisés sur Looker Studio" data-en="KPIs modeled on Looker Studio">KPIs modélisés sur Looker Studio</div></div>
+        <div class="stat-card"><div class="v grad">+45%</div><div class="l" data-fr="Pic de trafic organique atteint" data-en="Peak organic traffic achieved">Pic de trafic organique atteint</div></div>
       </div>
     </div>
   </div>
@@ -870,9 +888,9 @@ footer{
   <div class="container">
     <div class="section-label reveal" data-fr="Expériences" data-en="Experience">Expériences</div>
     <h2 class="reveal" data-fr="Parcours professionnel" data-en="Career path">Parcours professionnel</h2>
-    <p class="lede reveal" data-fr="Deux ans d'alternance pour bâtir une expertise full-stack du marketing B2B."
-       data-en="Two years of apprenticeship building full-stack B2B marketing expertise.">
-      Deux ans d'alternance pour bâtir une expertise full-stack du marketing B2B.
+    <p class="lede reveal" data-fr="Une alternance B2B + un poste actuel chez dormakaba pour bâtir une expertise full-stack du marketing data-driven."
+       data-en="One B2B apprenticeship + current role at dormakaba, building full-stack expertise in data-driven marketing.">
+      Une alternance B2B + un poste actuel chez dormakaba pour bâtir une expertise full-stack du marketing data-driven.
     </p>
 
     <div class="timeline">
