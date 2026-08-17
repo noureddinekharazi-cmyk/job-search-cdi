@@ -34,6 +34,7 @@ SOURCE_LABEL = {
     "apec": "Apec",
     "wttj": "WTTJ",
     "hellowork": "HelloWork",
+    "company_boards": "Page carrière",
     "linkedin_csv": "LinkedIn",
     "indeed_csv": "Indeed",
     "csv_import": "CSV",

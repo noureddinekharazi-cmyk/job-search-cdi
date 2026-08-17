@@ -202,3 +202,47 @@ excel_min_score: 40
 excel_highlight:
   green_min: 70
   yellow_min: 40
+
+# Entreprises scannées directement sur leur page carrière (source company_boards).
+# Complète les agrégateurs : les scale-ups tech publient souvent UNIQUEMENT sur
+# leur propre ATS, jamais sur France Travail/Apec/WTTJ/HelloWork.
+#
+# ⚠️ Liste de démarrage non vérifiée en conditions réelles — provider/slug à
+# confirmer avant le premier run (voir README "Ajouter une entreprise").
+# Un slug invalide ne casse rien : la source loggue un warning et continue.
+#
+# provider : greenhouse | lever | ashby | workable
+# slug     : identifiant ATS de l'entreprise (voir README pour la méthode)
+company_boards:
+  - name: Algolia
+    provider: greenhouse
+    slug: algolia
+    enabled: true
+  - name: Aircall
+    provider: greenhouse
+    slug: aircall
+    enabled: true
+  - name: Qonto
+    provider: greenhouse
+    slug: qonto
+    enabled: true
+  - name: Back Market
+    provider: greenhouse
+    slug: backmarket
+    enabled: true
+  - name: Mirakl
+    provider: greenhouse
+    slug: mirakl
+    enabled: true
+  - name: PayFit
+    provider: lever
+    slug: payfit
+    enabled: true
+  - name: Spendesk
+    provider: lever
+    slug: spendesk
+    enabled: true
+  - name: Swile
+    provider: lever
+    slug: swile
+    enabled: true

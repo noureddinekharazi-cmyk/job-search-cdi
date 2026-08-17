@@ -5,6 +5,7 @@ from scraper.sources.france_travail import FranceTravailSource
 from scraper.sources.apec import ApecSource
 from scraper.sources.welcome_to_jungle import WelcomeToJungleSource
 from scraper.sources.hellowork import HelloWorkSource
+from scraper.sources.company_boards import CompanyBoardsSource
 from scraper.sources.csv_import import CsvImportSource
 
 SOURCES: dict[str, type[Source]] = {
@@ -12,6 +13,7 @@ SOURCES: dict[str, type[Source]] = {
     "apec": ApecSource,
     "wttj": WelcomeToJungleSource,
     "hellowork": HelloWorkSource,
+    "company_boards": CompanyBoardsSource,
     "csv_import": CsvImportSource,
 }
 
@@ -22,5 +24,6 @@ __all__ = [
     "ApecSource",
     "WelcomeToJungleSource",
     "HelloWorkSource",
+    "CompanyBoardsSource",
     "CsvImportSource",
 ]

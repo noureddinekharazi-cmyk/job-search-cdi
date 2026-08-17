@@ -12,6 +12,7 @@ SourceName = Literal[
     "apec",
     "wttj",
     "hellowork",
+    "company_boards",
     "linkedin_csv",
     "indeed_csv",
     "csv_import",
@@ -72,3 +73,4 @@ class Config(BaseModel):
     scoring: dict[str, Any]
     excel_min_score: int
     excel_highlight: dict[str, int]
+    company_boards: list[dict[str, Any]] = Field(default_factory=list)

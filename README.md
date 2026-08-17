@@ -73,6 +73,40 @@ python -m scraper.cli run --source csv_import
 
 Le fichier est déplacé vers `data/imports/processed/` une fois ingéré.
 
+### 5. Scan des pages carrière d'entreprises ciblées
+
+France Travail/Apec/WTTJ/HelloWork sont des agrégateurs : de nombreuses
+scale-ups tech ne publient leurs offres que sur leur propre page carrière.
+La source `company_boards` interroge directement les APIs publiques des ATS
+(Greenhouse, Lever, Ashby, Workable) pour une liste d'entreprises que tu
+configures.
+
+```bash
+python -m scraper.cli run --source company_boards --dry-run
+```
+
+La liste vit dans `company_boards:` (fin de `config/search_config.yaml`),
+pré-remplie avec quelques scale-ups françaises à titre de démarrage — **à
+vérifier avant le premier run**, les slugs n'ont pas été testés en conditions
+réelles.
+
+**Ajouter une entreprise :**
+
+1. Ouvrir sa page carrière publique, ouvrir les outils dev du navigateur
+   (F12) → onglet Réseau, filtrer sur "fetch/XHR".
+2. Recharger la page et repérer une requête vers l'un de ces domaines :
+   - `boards-api.greenhouse.io/v1/boards/<slug>/jobs` → `provider: greenhouse`
+   - `api.lever.co/v0/postings/<slug>` → `provider: lever`
+   - `api.ashbyhq.com/posting-api/job-board/<slug>` → `provider: ashby`
+   - `apply.workable.com/api/v1/widget/accounts/<slug>` → `provider: workable`
+3. Le `<slug>` dans l'URL est l'identifiant à mettre dans `search_config.yaml`.
+4. Si aucune de ces requêtes n'apparaît, l'entreprise utilise un ATS non
+   supporté (Workday, SAP SuccessFactors, ATS interne...) — laisser de côté
+   ou passer par `csv_import`.
+
+Un slug erroné n'interrompt pas le run : la source loggue un warning pour
+cette entreprise et continue avec les suivantes.
+
 ## Automatisation
 
 ```bash
