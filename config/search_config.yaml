@@ -207,9 +207,11 @@ excel_highlight:
 # Complète les agrégateurs : les scale-ups tech publient souvent UNIQUEMENT sur
 # leur propre ATS, jamais sur France Travail/Apec/WTTJ/HelloWork.
 #
-# ⚠️ Liste de démarrage non vérifiée en conditions réelles — provider/slug à
-# confirmer avant le premier run (voir README "Ajouter une entreprise").
-# Un slug invalide ne casse rien : la source loggue un warning et continue.
+# Statut vérifié le 28/08/2026 par un run réel (dry-run) :
+#   - Algolia, Mirakl, Swile : slugs OK (200), 65 offres récupérées au total
+#   - Aircall, Qonto, Back Market, PayFit, Spendesk : 404, slug invalide ou
+#     ATS changé → désactivées ci-dessous en attendant le bon slug
+#     (voir README "Ajouter une entreprise" pour retrouver le bon identifiant)
 #
 # provider : greenhouse | lever | ashby | workable
 # slug     : identifiant ATS de l'entreprise (voir README pour la méthode)
@@ -221,15 +223,15 @@ company_boards:
   - name: Aircall
     provider: greenhouse
     slug: aircall
-    enabled: true
+    enabled: false  # 404 confirmé 28/08/2026 — slug à retrouver
   - name: Qonto
     provider: greenhouse
     slug: qonto
-    enabled: true
+    enabled: false  # 404 confirmé 28/08/2026 — slug à retrouver
   - name: Back Market
     provider: greenhouse
     slug: backmarket
-    enabled: true
+    enabled: false  # 404 confirmé 28/08/2026 — slug à retrouver
   - name: Mirakl
     provider: greenhouse
     slug: mirakl
@@ -237,11 +239,11 @@ company_boards:
   - name: PayFit
     provider: lever
     slug: payfit
-    enabled: true
+    enabled: false  # 404 confirmé 28/08/2026 — slug à retrouver
   - name: Spendesk
     provider: lever
     slug: spendesk
-    enabled: true
+    enabled: false  # 404 confirmé 28/08/2026 — slug à retrouver
   - name: Swile
     provider: lever
     slug: swile
